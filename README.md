@@ -1,289 +1,256 @@
+# 👋 Hi, I'm Shaheer Khan Qureshi
 
-<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Backend-Focused+Full-Stack+Developer;Node.js+%7C+JavaScript+%7C+Python;Building+APIs%2C+Automation+%26+Data-Driven+Systems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Backend-Focused+Full-Stack+Developer;Node.js+%7C+JavaScript+%7C+Python;Building+APIs%2C+Automation+%26+Data-Driven+Systems)" alt="Typing introduction" />
+\</p>
 
-# SHAHEER KHAN QURESHI
-
-### Full-Stack Software Engineer
-
-**Building practical solutions. Engineering better systems. Turning ideas into reality.**
-
-<br/>
-
-<a href="https://shaheerkhanqureshi.netlify.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/shaheerkhanqureshi/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/ShaheerKhanQureshi">
-  <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Backend+Engineering+%26+API+Development;Node.js+%7C+React+%7C+Python+%7C+MySQL;Building+Software+That+Solves+Real+Problems" />
-
-</div>
+\<p align="center">
+&#x20; \<a href="[https://shaheerkhanqureshi.netlify.app](https://shaheerkhanqureshi.netlify.app)">Portfolio\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/shaheerkhanqureshi/](https://www.linkedin.com/in/shaheerkhanqureshi/)">LinkedIn\</a> •
+&#x20; \<a href="mailto\:qshaheerkhan\@gmail.com">Email\</a>
+\</p>
 
 ---
 
-## `01` / ABOUT ME
+### `01 / Engineering mindset`
 
-Hi, I'm **Shaheer**, a Software Engineering graduate and Full-Stack Developer based in Karachi, Pakistan.
+I'm a backend-focused Full-Stack Software Engineer interested in building practical software, reliable APIs, automation tools, and data-driven applications.
 
-I specialize in building complete software solutions — from backend architecture and database design to API development and frontend interfaces.
+My primary focus is backend engineering with Node.js and JavaScript, supported by experience in Python scripting, database design, API development, and application workflows.
 
-My engineering journey started with backend development and evolved into full-stack engineering, automation, data analytics, and application security.
+I enjoy taking a problem from its underlying logic to a working software solution.
 
-I enjoy working on projects that solve real problems, simplify workflows, and turn complex requirements into functional applications.
+```js
+const shaheer = {
+  location: "Karachi, Pakistan",
+  focus: ["Backend Engineering", "API Development", "Automation"],
+  languages: ["JavaScript", "Python", "SQL"],
+  databases: ["MySQL", "MongoDB"],
+  currentlyInterestedIn: [
+    "System Design",
+    "AI Integration",
+    "Workflow Automation"
+  ],
+  availability: "Open to remote & international opportunities"
+};
+```
 
-- **Primary Focus:** Full-Stack & Backend Development
-- **Backend:** Node.js, Express.js, Python
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Databases:** MySQL, MongoDB, PostgreSQL
-- **Interests:** AI, Automation, Data Science & Cybersecurity
-- **Location:** Karachi, Pakistan
-- **Availability:** Open to opportunities and relocation
+### `02 / Selected engineering projects`
 
----
+A collection of systems and applications I've worked on across backend development, full-stack engineering, data analytics, and automation.
 
-## `02` / WHAT I DO
+\<details> \<summary>\<strong>01 — ER QR-Based Patient Compliance & Workflow System\</strong> · Full-Stack Developer\</summary>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Context:** ChildLife Foundation
 
-### ⚡ Full-Stack Development
+An internal technical initiative designed to support patient identification and structured ER workflow compliance through QR-based patient identification.
 
-Building complete web applications with modern frontend and backend technologies.
+**Workflow:**
 
-- Web application development
-- React interfaces
-- Backend architecture
-- REST API development
-- Authentication systems
+`Triage → Patient Details → QR Identification → Staff Checklist → Submission → Reporting`
 
-</td>
-<td width="50%" valign="top">
+**Key areas:**
 
-### ⚙️ Backend Engineering
+- QR-based patient identification and workflow tracking.
+- Role-oriented staff workflows.
+- Shift, unit, and emergency-room organization.
+- Timestamped submissions and compliance records.
+- Dashboard and reporting workflow.
 
-Designing reliable backend systems and database-driven applications.
+Developed alongside my operations responsibilities, with practical testing in the working environment.
 
-- Node.js & Express.js
-- Python development
-- API integrations
-- Database architecture
-- Server-side automation
+\</details>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\<details> \<summary>\<strong>02 — Pakistan Navy IPMS: Integrated Platform Management System Simulation\</strong> · Team Lead & Backend Developer\</summary>
 
-### 📊 Data & Intelligence
+**Context:** PNS Babur simulation project
 
-Working with data to extract insights and develop analytical solutions.
+A platform management system simulation focused on representing shipboard machinery monitoring and training workflows.
 
-- Data scraping
-- Data processing
-- Exploratory analysis
-- Data visualization
-- Machine learning exploration
+**Backend:** Node.js · MySQL
 
-</td>
-<td width="50%" valign="top">
+**System concepts:**
 
-### 🔐 Security & Automation
+- Local network architecture.
+- Central controller with multiple client interfaces.
+- Instructor-controlled and trainee-viewing workflows.
+- Propulsion and main-engine monitoring.
+- Diesel generator monitoring and simulated operational readings.
 
-Exploring security practices and building automation solutions.
+The project involved collaboration across backend, frontend, and UI/UX responsibilities. This was a simulation/training project, not an operational Navy deployment.
 
-- Python automation
-- Bot development
-- Network security
-- Vulnerability assessment
-- Penetration testing fundamentals
+\</details>
 
-</td>
-</tr>
-</table>
+\<details> \<summary>\<strong>03 — Mentor Health Risk Assessment\</strong> · Backend Developer\</summary>
 
----
+A health risk assessment application built around structured assessment responses and report generation.
 
-## `03` / TECHNOLOGY STACK
+**Backend:** Node.js · MySQL
 
-<div align="center">
+**Key areas:**
 
-### Languages
+- Structured JSON assessment-response storage.
+- Backend assessment processing.
+- Database-driven application workflows.
+- Dashboard integration.
+- PDF reports with charts and assessment results.
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,html,css" />
+[View repository](https://github.com/ShaheerKhanQureshi/Health_Risk_Assessment)
 
-### Frontend & Backend
+\</details>
 
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,flask,bootstrap" />
+\<details> \<summary>\<strong>04 — Data Pulse\</strong> · Data Analytics & Visualization\</summary>
 
-### Databases
+A data profiling and machine-learning workflow project designed to automate dataset exploration and model selection.
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+**Key areas:**
 
-### Tools & Development
+- Automated data profiling.
+- Machine-learning model comparison.
+- Model evaluation and reporting.
+- Deployable output formats.
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" />
+[View repository](https://github.com/ShaheerKhanQureshi/Data-Pulse-master)
 
-### Data Science
+\</details>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+\<details> \<summary>\<strong>05 — Ledger Vendor Management System\</strong> · Backend Developer\</summary>
 
-</div>
+A vendor and financial ledger management backend built to organize vendor records and track business transactions.
 
----
+**Stack:** Node.js · Express.js · MySQL · REST APIs
 
-## `04` / SELECTED PROJECTS
+**Key areas:**
 
-### 🚢 PNS Babur — Integrated Platform Management System
+- Vendor management and CRUD operations.
+- Vendor-linked ledger entries.
+- Debit, credit, balance and transaction tracking.
+- Dashboard summaries and transaction insights.
+- PDF and Excel ledger reporting.
+- User registration and password hashing with bcrypt.
 
-**Team Lead & Backend Developer**
+**Architecture:** Express routes → Controllers → MySQL database → Reporting utilities.
 
-A LAN-based monitoring and training platform designed for naval engineering operations.
+[Explore repository](https://github.com/ShaheerKhanQureshi/ledgervendormanagment)
 
-- Developed backend services using Node.js and MySQL.
-- Implemented a centralized controller and four client interfaces.
-- Designed instructor and trainee access levels.
-- Developed monitoring workflows for propulsion and main engine systems.
-- Collaborated on a React and Electron desktop application.
+\</details>
 
-`Node.js` `MySQL` `React` `Electron`
+\<details>
+\<summary>\<strong>06 — Twitter Sentiment Analysis\</strong> · NLP & Data Analysis\</summary>
 
----
+A natural language processing project for classifying Twitter text into sentiment categories.
 
-### 🏥 Emergency Room QR Compliance System
+**Key areas:**
 
-**Full-Stack Developer**
+- Text preprocessing.
+- Sentiment classification.
+- Positive, negative and neutral sentiment analysis.
+- Dataset-based analysis using Kaggle data.
 
-A healthcare workflow application designed to digitize patient identification and ER compliance processes.
+[View repository](https://github.com/ShaheerKhanQureshi/Twitter-Sentiment-Analysis-master)
 
-- Developed frontend and backend functionality.
-- Implemented QR-based patient identification.
-- Designed digital checklists and unit-based workflows.
-- Integrated patient information and submission timestamps.
-- Developed reporting and operational tracking features.
-
-`Node.js` `Express.js` `React` `MySQL` `PWA`
+\</details>
 
 ---
 
-### 🩺 Mentor Health Risk Assessment
+### `03 / API engineering lab`
 
-**Full-Stack Developer**
+I work with RESTful API design, backend request handling, database operations, and structured JSON responses.
 
-A health assessment platform that processes assessment responses and generates structured reports.
+|  Method  | Typical purpose            |
+| :------: | -------------------------- |
+|   `GET`  | Retrieve resources         |
+|  `POST`  | Create resources           |
+|   `PUT`  | Update existing resources  |
+|  `PATCH` | Partially update resources |
+| `DELETE` | Remove resources           |
 
-- Developed backend APIs using Node.js.
-- Integrated MySQL database architecture.
-- Built an interactive Bootstrap dashboard.
-- Implemented JSON-based assessment responses.
-- Developed PDF reporting with charts.
+\<details>
+\<summary>\<strong>Example — Vendor API workflow\</strong>\</summary>
 
-`Node.js` `MySQL` `Bootstrap` `REST API`
+**Create a vendor**
 
----
+```http
+POST /api/vendors/addvendor
+Content-Type: application/json
+```
 
-### 📊 Data Pulse
+```json
+{
+  "company_name": "Example Supplies",
+  "supplier_name": "Ali Khan",
+  "contact_number": "03001234567",
+  "bank_details": "Example Bank"
+}
+```
 
-**Data Analytics & Visualization**
+**Retrieve vendors**
 
-A data analytics project focused on processing datasets, extracting meaningful insights, and presenting results through visualizations.
+```http
+GET /api/vendors/getvendors
+```
 
-`Python` `Pandas` `NumPy` `Data Visualization`
+**Update a vendor**
 
----
+```http
+PUT /api/vendors/:id
+```
 
-### 🧠 Health Risk Assessment
+**Delete a vendor**
 
-**Data Science & Machine Learning**
+```http
+DELETE /api/vendors/:id
+```
 
-An analytical project exploring health-related datasets, risk factors, and predictive approaches.
+These examples reflect the routes in the Ledger Vendor Management System.
 
-`Python` `Machine Learning` `Data Analysis`
-
-<div align="center">
-
-**Explore more projects**
-
-<a href="https://github.com/ShaheerKhanQureshi?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## `05` / PROFESSIONAL EXPERIENCE
-
-| Organization | Experience |
-|:---|:---|
-| **ChildLife Foundation** | Software solutions & operational technology |
-| **Methologik (Private) Limited** | Software Engineering, Backend Development & APIs |
-| **SataTech** | Web Development, Software Engineering & Automation |
-
----
-
-## `06` / CURRENT INTERESTS
-
-- Artificial Intelligence & AI Agents
-- Large Language Models & Prompt Engineering
-- Backend Architecture & System Design
-- Workflow Automation & n8n
-- Data Science & Machine Learning
-- Cybersecurity & Ethical Hacking
-
-I believe in continuous learning through practical implementation rather than just theoretical exploration.
+\</details>
 
 ---
 
-## `07` / GITHUB STATISTICS
+### `04 / Technology stack`
 
-<div align="center">
+**Languages & Backend**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ShaheerKhanQureshi&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanQureshi&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
+\
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShaheerKhanQureshi&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
+**Databases & Data**
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShaheerKhanQureshi&theme=tokyo-night&hide_border=true" />
 
-</div>
+\
+
+
+**Tools & Workflow**
+
+
+
+\
+
 
 ---
 
-## `08` / LET'S CONNECT
+### `05 / GitHub activity`
 
-<div align="center">
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ShaheerKhanQureshi&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ShaheerKhanQureshi\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanQureshi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanQureshi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" />
+\</p>
 
-I'm always open to interesting engineering challenges, collaborations, and opportunities to build meaningful technology.
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=ShaheerKhanQureshi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShaheerKhanQureshi\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
 
-<br/>
+---
 
-<a href="https://shaheerkhanqureshi.netlify.app">
-  <img src="https://img.shields.io/badge/WEBSITE-Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/shaheerkhanqureshi/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Shaheer_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### `06 / Let's build something useful`
 
-<br/><br/>
+I'm interested in working on meaningful software products, backend systems, API integrations, and automation-driven solutions.
 
-**THINK. BUILD. TEST. IMPROVE. REPEAT.**
+If you're building something interesting, let's connect.
 
-<br/>
+\<p align="center">   \<a href="mailto\:qshaheerkhan\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-36BCF7?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-36BCF7?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.linkedin.com/in/shaheerkhanqureshi/](https://www.linkedin.com/in/shaheerkhanqureshi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
 
-<img src="https://komarev.com/ghpvc/?username=ShaheerKhanQureshi&style=flat-square&color=36BCF7&label=PROFILE+VIEWS" />
-
-</div>
+\<p align="center">   \<i>Build with purpose. Engineer with curiosity.\</i> \</p>
