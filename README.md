@@ -1,29 +1,34 @@
 <div align="center">
 
-![Shaheer Khan Qureshi — Backend-focused full-stack engineer](assets/header.svg)
+![Shaheer Khan Qureshi — software engineering](assets/hero.svg)
 
-![Engineering focus](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=900&color=60D9B0&center=true&vCenter=true&width=620&height=45&lines=Backend-Focused+Full-Stack+Engineer%3BNode.js+%26+JavaScript+Developer%3BAPI+%26+Database+Engineering%3BPython+Automation%3BSoftware+Development+%26+Problem+Solving)
+[Portfolio](https://shaheerkhanqureshi.netlify.app) · [LinkedIn](https://www.linkedin.com/in/shaheerkhanqureshi/) · [GitHub](https://github.com/ShaheerKhanQureshi) · [Email](mailto:qshaheer.khan@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-101925?style=for-the-badge&logo=googlechrome&logoColor=60D9B0)](https://shaheerkhanqureshi.netlify.app) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-101925?style=for-the-badge&logo=linkedin&logoColor=82C7FF)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Email](https://img.shields.io/badge/EMAIL-101925?style=for-the-badge&logo=gmail&logoColor=F0C674)](mailto:qshaheer.khan@gmail.com)
+### Beyond writing code.
+
+I build backend services, full-stack applications, automation and data-driven solutions that make complex workflows easier to use.
+
+[Selected work](#selected-engineering-work) · [Engineering ecosystem](#engineering-ecosystem) · [Repository gallery](#repository-gallery) · [Activity](#engineering-activity)
 
 </div>
 
-## `~/about` — From requirements to working systems
+## Selected engineering work
 
-I am a software engineering graduate who enjoys the part of software that makes everything else work: backend logic, APIs, databases and integration. I also build full-stack applications, automate repetitive workflows and turn operational data into useful reports.
+Six systems, different problems, one engineering mindset. Expand a case study to see the technical contribution.
 
-```text
-shaheer@engineering:~$ cat approach.txt
-> Understand the problem before choosing the technology.
-> Design the data and interfaces before building the features.
-> Build, test, refine — make the workflow actually work.
-```
+| ![ER Compliance](assets/case-1.svg) | ![PNS Babur / IPMS](assets/case-2.svg) |
+| :---: | :---: |
+| [Inspect case study 1](#case-study-1) | [Inspect case study 2](#case-study-2) |
 
-## `~/work` — Selected systems
+| ![Mentor Health](assets/case-3.svg) | ![Data Pulse](assets/case-4.svg) |
+| :---: | :---: |
+| [Inspect case study 3](#case-study-3) | [Inspect case study 4](#case-study-4) |
 
-Six projects across healthcare, engineering simulation, business operations and data analysis. **Expand any project to inspect my contribution.**
+| ![Twitter Sentiment](assets/case-5.svg) | ![Ledger Management](assets/case-6.svg) |
+| :---: | :---: |
+| [Inspect case study 5](#case-study-5) | [Inspect case study 6](#case-study-6) |
 
-![Project 01 — ER QR Compliance](assets/project-01.svg)
+### Case study 1
 
 <details>
 <summary><strong>01 · ER QR-Based Patient Compliance & Workflow System</strong> — Full-Stack Developer</summary>
@@ -49,7 +54,7 @@ A QR-based application designed to support emergency-room patient identification
 
 </details>
 
-![Project 02 — IPMS / PNS Babur](assets/project-02.svg)
+### Case study 2
 
 <details>
 <summary><strong>02 · Pakistan Navy IPMS Simulation (PNS Babur)</strong> — Team Lead & Backend Developer</summary>
@@ -74,7 +79,7 @@ An Integrated Platform Management System simulation built around naval engineeri
 
 </details>
 
-![Project 03 — Mentor Health Risk](assets/project-03.svg)
+### Case study 3
 
 <details>
 <summary><strong>03 · Mentor Health Risk Assessment</strong> — Backend Developer</summary>
@@ -99,7 +104,7 @@ A database-backed health risk assessment application for processing assessment r
 
 </details>
 
-![Project 04 — Data Pulse](assets/project-04.svg)
+### Case study 4
 
 <details>
 <summary><strong>04 · Data Pulse</strong> — Data Analytics & Visualization</summary>
@@ -124,7 +129,7 @@ A data analysis workflow designed to simplify dataset profiling, compare candida
 
 </details>
 
-![Project 05 — Twitter Sentiment](assets/project-05.svg)
+### Case study 5
 
 <details>
 <summary><strong>05 · Twitter Sentiment Analysis</strong> — NLP & Data Analysis</summary>
@@ -149,7 +154,7 @@ A sentiment analysis project using a Twitter dataset to explore positive, negati
 
 </details>
 
-![Project 06 — Ledger Vendor Management](assets/project-06.svg)
+### Case study 6
 
 <details>
 <summary><strong>06 · Ledger Vendor Management System</strong> — Backend Developer</summary>
@@ -176,72 +181,59 @@ A Node.js backend for managing vendor records, financial ledger activity, and bu
 
 </details>
 
-[Browse all repositories ↗](https://github.com/ShaheerKhanQureshi?tab=repositories)
+## Engineering ecosystem
 
-## `~/architecture` — How I connect the pieces
-
-```mermaid
-flowchart LR
-    A[User interface] --> B[REST API]
-    B --> C[Application logic]
-    C --> D[(Database)]
-    C --> E[Automation]
-    D --> F[Data processing]
-    F --> G[Reports and insights]
-```
-
-*Conceptual illustration of my engineering approach, not the architecture of a specific deployed system.*
-
-<details>
-<summary><strong>Inspect engineering capabilities</strong></summary>
-
-| Layer | Engineering focus |
-| --- | --- |
-| Interface | Full-stack web applications and workflow design |
-| Services | Backend development, REST APIs and software integration |
-| Persistence | Database management, queries and structured data |
-| Processing | Python scripting, automation and data processing |
-| Outputs | Analytics, dashboards and report generation |
-
-</details>
-
-## `~/stack` — Tools I build with
+![Engineering capabilities connected across services, interfaces, data and automation](assets/ecosystem.svg)
 
 <div align="center">
 
-![Languages and frameworks](https://skillicons.dev/icons?i=js,py,nodejs,express,react,mysql,mongodb,git,github,postman&perline=5&theme=dark)
+**Technology DNA**
+
+![JavaScript, Python, Node.js, Express, React, MySQL, MongoDB, Git](https://skillicons.dev/icons?i=js,py,nodejs,express,react,mysql,mongodb,git&perline=8&theme=dark)
 
 `SQL` · `REST APIs` · `Python automation` · `Data analysis` · `AI-assisted engineering`
 
 </div>
 
-## `~/activity` — Code in motion
+## Repository gallery
 
-<div align="center">
+A visual index of the six repositories featured in my public repository collection. Select a card to open its repository.
 
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ShaheerKhanQureshi&bg_color=101925&color=82C7FF&line=60D9B0&point=F0C674&hide_border=true)
+| [![Data Pulse](assets/pin-1.svg)](https://github.com/ShaheerKhanQureshi/Data-Pulse-master) | [![Twitter Sentiment](assets/pin-2.svg)](https://github.com/ShaheerKhanQureshi/Twitter-Sentiment-Analysis-master) |
+| :---: | :---: |
 
-</div>
+| [![Health Risk Assessment](assets/pin-3.svg)](https://github.com/ShaheerKhanQureshi/Health_Risk_Assessment) | [![Ledger Vendor Management](assets/pin-4.svg)](https://github.com/ShaheerKhanQureshi/ledgervendormanagment) |
+| :---: | :---: |
+
+| [![Django Health Risk](assets/pin-5.svg)](https://github.com/ShaheerKhanQureshi/django-health_risk_assessment) | [![Insurance Calculator](assets/pin-6.svg)](https://github.com/ShaheerKhanQureshi/Insurance-Calculator) |
+| :---: | :---: |
+
+[Browse all public repositories →](https://github.com/ShaheerKhanQureshi?tab=repositories)
+
+## Engineering activity
+
+![Code momentum](assets/activity.svg)
+
+[![Contribution activity animation](assets/contributions.svg)](https://github.com/ShaheerKhanQureshi?tab=overview)
 
 <details>
-<summary><strong>Expand GitHub statistics and contribution streak</strong></summary>
+<summary><strong>Explore contribution history and repository activity</strong></summary>
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=ShaheerKhanQureshi&show_icons=true&theme=github_dark&hide_border=true)
+- [Native GitHub contribution calendar and activity](https://github.com/ShaheerKhanQureshi?tab=overview)
+- [Repository languages and code](https://github.com/ShaheerKhanQureshi?tab=repositories)
 
-![Most-used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanQureshi&layout=compact&theme=github_dark&hide_border=true)
-
-![Contribution streak](https://streak-stats.demolab.com?user=ShaheerKhanQureshi&theme=github-dark-blue&hide_border=true)
+The animated contribution grid refreshes through GitHub Actions. Native GitHub activity remains the authoritative record.
 
 </details>
 
-## `~/connect` — Let's build something useful
+## Let's build something useful
 
-Based in Karachi, Pakistan. Interested in backend engineering, practical automation, data-driven software and meaningful integrations.
-
-[Portfolio](https://shaheerkhanqureshi.netlify.app) · [LinkedIn](https://www.linkedin.com/in/shaheerkhanqureshi/) · [GitHub](https://github.com/ShaheerKhanQureshi) · [Email](mailto:qshaheer.khan@gmail.com)
+Based in Karachi, Pakistan. Interested in software engineering, backend architecture, practical automation and data-driven applications.
 
 <div align="center">
 
-`$ exit` — **Always building. Always learning.**
+[![Portfolio](assets/contact-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![LinkedIn](assets/contact-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Email](assets/contact-email.svg)](mailto:qshaheer.khan@gmail.com) [![GitHub](assets/contact-github.svg)](https://github.com/ShaheerKhanQureshi)
+
+**Ideas → Architecture → Working software**
 
 </div>
