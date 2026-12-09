@@ -2,7 +2,7 @@
 
 ![Shaheer Khan Qureshi — backend-focused full-stack engineer; Karachi, Pakistan](assets/hero.svg)
 
-[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheer.khan@gmail.com)
+[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheerkhan@gmail.com)
 
 [![Selected work](assets/btn-work.svg)](#selected-work) [![Engineering](assets/btn-skills.svg)](#engineering) [![Repositories](assets/btn-repos.svg)](#repositories) [![Code activity](assets/btn-activity.svg)](#activity)
 
@@ -99,7 +99,7 @@ Contribution animation is generated from GitHub activity. The native contributio
 
 <div align="center">
 
-[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheer.khan@gmail.com)
+[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheerkhan@gmail.com)
 
 **Ideas → Architecture → Working software**
 
