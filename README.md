@@ -1,238 +1,105 @@
 <div align="center">
 
-![Shaheer Khan Qureshi — software engineering](assets/hero.svg)
+![Shaheer Khan Qureshi — backend-focused full-stack engineer; Karachi, Pakistan](assets/hero.svg)
 
-[Portfolio](https://shaheerkhanqureshi.netlify.app) · [LinkedIn](https://www.linkedin.com/in/shaheerkhanqureshi/) · [GitHub](https://github.com/ShaheerKhanQureshi) · [Email](mailto:qshaheer.khan@gmail.com)
+[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheer.khan@gmail.com)
 
-### Beyond writing code.
-
-I build backend services, full-stack applications, automation and data-driven solutions that make complex workflows easier to use.
-
-[Selected work](#selected-engineering-work) · [Engineering ecosystem](#engineering-ecosystem) · [Repository gallery](#repository-gallery) · [Activity](#engineering-activity)
+[![Selected work](assets/btn-work.svg)](#selected-work) [![Engineering](assets/btn-skills.svg)](#engineering) [![Repositories](assets/btn-repos.svg)](#repositories) [![Code activity](assets/btn-activity.svg)](#activity)
 
 </div>
 
-## Selected engineering work
+## Selected work
 
-Six systems, different problems, one engineering mindset. Expand a case study to see the technical contribution.
+Six projects across healthcare, simulation, analytics and business systems. Expand each project for its visual engineering case study.
 
-| ![ER Compliance](assets/case-1.svg) | ![PNS Babur / IPMS](assets/case-2.svg) |
-| :---: | :---: |
-| [Inspect case study 1](#case-study-1) | [Inspect case study 2](#case-study-2) |
-
-| ![Mentor Health](assets/case-3.svg) | ![Data Pulse](assets/case-4.svg) |
-| :---: | :---: |
-| [Inspect case study 3](#case-study-3) | [Inspect case study 4](#case-study-4) |
-
-| ![Twitter Sentiment](assets/case-5.svg) | ![Ledger Management](assets/case-6.svg) |
-| :---: | :---: |
-| [Inspect case study 5](#case-study-5) | [Inspect case study 6](#case-study-6) |
-
-### Case study 1
+![ER QR Compliance — Full-Stack Developer. QR identification, staff workflows and compliance](assets/cover-1.svg)
 
 <details>
-<summary><strong>01 · ER QR-Based Patient Compliance & Workflow System</strong> — Full-Stack Developer</summary>
+<summary><strong>Explore ER QR Compliance — Full-Stack Developer</strong></summary>
 
-
-
-**Healthcare operations · Internal workflow application**
-
-A QR-based application designed to support emergency-room patient identification, staff workflows, and digital compliance tracking.
-
-**What the system covers**
-- Patient and visit details associated with triage and unit-specific workflows.
-- QR-based identification to support the correct patient workflow.
-- Role-specific staff activities and structured compliance checklists.
-- Recorded submission timestamps and staff activity for operational tracking.
-- Reporting and dashboard views to review workflow completion and exceptions.
-
-**My contribution:** Full-stack application development, backend APIs, MySQL integration, frontend workflows, authentication and access-control implementation, and reporting functionality.
-
-**Stack:** `Node.js` `Express.js` `React` `MySQL` `REST APIs` `QR Workflows`
-
-**Project context:** Tested in real operational working conditions. This description does not imply formal institutional approval or production deployment. No patient-identifiable information or internal application links are shared.
+![Digitize patient identification and compliance submissions. Flow: Triage & QR lookup, Staff checklist, API & MySQL, Operational reporting. Highlights: Patient identification, Role-based workflows, Submission timestamps, Reporting & tracking. Stack: Node.js, Express, React, MySQL, PWA. Tested in real operational conditions; no institutional endorsement implied.](assets/study-1.svg)
 
 </details>
 
-### Case study 2
+![PNS Babur / IPMS — Team Lead & Backend Developer. LAN-based monitoring and training simulation](assets/cover-2.svg)
 
 <details>
-<summary><strong>02 · Pakistan Navy IPMS Simulation (PNS Babur)</strong> — Team Lead & Backend Developer</summary>
+<summary><strong>Explore PNS Babur / IPMS — Team Lead &amp; Backend Developer</strong></summary>
 
-
-
-**Engineering simulation · LAN-based training system**
-
-An Integrated Platform Management System simulation built around naval engineering monitoring and training scenarios.
-
-**What the system covers**
-- A central controller and four client interfaces communicating over a local network.
-- Separate instructor and trainee roles for simulation controls and monitoring.
-- Simulated propulsion, main-engine, and diesel-generator operational parameters.
-- Data exchange between controller, clients, and supporting database services.
-
-**My contribution:** Team coordination, backend development, MySQL integration, and controller-to-client communication logic. React/Electron interface development was collaborative work, not solely my implementation.
-
-**Stack:** `Node.js` `MySQL` `React` `Electron` `LAN Networking`
-
-**Important:** This is a training/simulation project, **not an officially deployed Pakistan Navy system**.
+![Connect a central controller to four client screens. Flow: Instructor controls, LAN controller, Client displays, Simulated parameters. Highlights: Propulsion monitoring, Main engine simulation, Diesel generators, Instructor / trainee roles. Stack: Node.js, MySQL, React, Electron, LAN. Training simulation only; not an officially deployed Navy system.](assets/study-2.svg)
 
 </details>
 
-### Case study 3
+![Mentor Health Risk Assessment — Backend Developer. Assessment processing and structured reports](assets/cover-3.svg)
 
 <details>
-<summary><strong>03 · Mentor Health Risk Assessment</strong> — Backend Developer</summary>
+<summary><strong>Explore Mentor Health Risk Assessment — Backend Developer</strong></summary>
 
-
-
-**Health assessment · Backend APIs & reporting**
-
-A database-backed health risk assessment application for processing assessment responses and producing structured outputs.
-
-**What the system covers**
-- Assessment input handling and structured JSON-based responses.
-- MySQL-backed assessment record management.
-- Backend API integration with a dashboard interface.
-- PDF report generation with charts for assessment results.
-
-**My contribution:** Node.js backend services, database integration, response-processing workflows, and reporting logic.
-
-**Stack:** `Node.js` `MySQL` `REST APIs` `JSON` `PDF Reporting`
-
-
+![Process assessment responses and generate usable outputs. Flow: Assessment inputs, Node.js API, JSON & MySQL, PDF / charts. Highlights: Response processing, Database integration, Dashboard integration, PDF reporting. Stack: Node.js, MySQL, REST APIs, JSON. Backend contribution; dashboard integration is not a frontend ownership claim.](assets/study-3.svg)
 
 </details>
 
-### Case study 4
+![Data Pulse — Data Analytics & Visualization. Data profiling and model comparison](assets/cover-4.svg)
 
 <details>
-<summary><strong>04 · Data Pulse</strong> — Data Analytics & Visualization</summary>
+<summary><strong>Explore Data Pulse — Data Analytics &amp; Visualization</strong></summary>
 
+![Simplify dataset exploration and model evaluation. Flow: Dataset input, Data profiling, Model comparison, Report outputs. Highlights: Automated profiling, Exploratory analysis, Model evaluation, Report generation. Stack: Python, Data profiling, ML, Visualization. Analytical project; no benchmark or accuracy claims.](assets/study-4.svg)
 
-
-**Data profiling · Machine learning comparison**
-
-A data analysis workflow designed to simplify dataset profiling, compare candidate machine learning models, and generate reports.
-
-**What the project covers**
-- Automated dataset profiling and exploratory analysis.
-- Model comparison and selection support.
-- Report generation to communicate analysis results.
-- Output formats intended to support further use or deployment.
-
-**My contribution:** Data analytics, model evaluation workflows, and visualization/report presentation.
-
-**Focus:** `Python` `Data Profiling` `Machine Learning` `Model Comparison` `Reporting`
-
-[**Explore the Data Pulse repository**](https://github.com/ShaheerKhanQureshi/Data-Pulse-master)
+[![View source: Data Pulse](assets/btn-source.svg)](https://github.com/ShaheerKhanQureshi/Data-Pulse-master)
 
 </details>
 
-### Case study 5
+![Twitter Sentiment Analysis — NLP & Data Analysis. Classifying text into sentiment categories](assets/cover-5.svg)
 
 <details>
-<summary><strong>05 · Twitter Sentiment Analysis</strong> — NLP & Data Analysis</summary>
+<summary><strong>Explore Twitter Sentiment Analysis — NLP &amp; Data Analysis</strong></summary>
 
+![Explore sentiment in Twitter data using NLP. Flow: Twitter dataset, Text preprocessing, NLP classification, Visual analysis. Highlights: Data preparation, Positive sentiment, Neutral sentiment, Negative sentiment. Stack: Python, NLP, Text classification. Uses a dataset; no live Twitter integration claimed.](assets/study-5.svg)
 
-
-**Natural language processing · Sentiment classification**
-
-A sentiment analysis project using a Twitter dataset to explore positive, negative, and neutral sentiment in text.
-
-**What the project covers**
-- Text preprocessing and dataset preparation.
-- NLP-based sentiment classification.
-- Model training and evaluation.
-- Visualizations and an interactive dashboard for sentiment trends.
-
-**My contribution:** Data preparation, sentiment analysis, evaluation, and visualization work.
-
-**Focus:** `Python` `NLP` `Text Classification` `Data Visualization`
-
-[**Explore the Twitter Sentiment Analysis repository**](https://github.com/ShaheerKhanQureshi/Twitter-Sentiment-Analysis-master)
+[![View source: Twitter Sentiment Analysis](assets/btn-source.svg)](https://github.com/ShaheerKhanQureshi/Twitter-Sentiment-Analysis-master)
 
 </details>
 
-### Case study 6
+![Ledger Vendor Management — Backend Developer. Vendor accounts, ledger and financial reporting](assets/cover-6.svg)
 
 <details>
-<summary><strong>06 · Ledger Vendor Management System</strong> — Backend Developer</summary>
+<summary><strong>Explore Ledger Vendor Management — Backend Developer</strong></summary>
 
+![Build a database-backed vendor and ledger system. Flow: Vendor records, Debit / credit, REST API & DB, Reports & exports. Highlights: Vendor management, Ledger tracking, Dashboard statistics, PDF / Excel / CSV. Stack: Node.js, Express, MySQL, bcrypt, ExcelJS, PDFKit. Includes registration, login, and vendor-wise / date-wise reports.](assets/study-6.svg)
 
-
-**Business operations · Vendor accounts & financial reporting**
-
-A Node.js backend for managing vendor records, financial ledger activity, and business reporting.
-
-**What the system covers**
-- Vendor profile and record management.
-- Debit and credit ledger entries for tracking transactions.
-- Dashboard statistics and financial summaries.
-- Vendor-wise and date-wise reporting.
-- Report exports in PDF, Excel, and CSV formats.
-- User registration, login, and bcrypt-based password hashing.
-
-**My contribution:** Backend application logic, Express REST APIs, MySQL data handling, authentication workflows, and financial report generation.
-
-**Stack:** `Node.js` `Express.js` `MySQL` `REST APIs` `bcrypt` `ExcelJS` `PDFKit`
-
-[**Explore the Ledger Vendor Management repository**](https://github.com/ShaheerKhanQureshi/ledgervendormanagment)
+[![View source: Ledger Vendor Management](assets/btn-source.svg)](https://github.com/ShaheerKhanQureshi/ledgervendormanagment)
 
 </details>
 
-## Engineering ecosystem
+## Engineering
 
-![Engineering capabilities connected across services, interfaces, data and automation](assets/ecosystem.svg)
+![Engineering ecosystem: interfaces, services, databases, automation, data analysis, delivery.](assets/ecosystem.svg)
 
-<div align="center">
+## Repositories
 
-**Technology DNA**
-
-![JavaScript, Python, Node.js, Express, React, MySQL, MongoDB, Git](https://skillicons.dev/icons?i=js,py,nodejs,express,react,mysql,mongodb,git&perline=8&theme=dark)
-
-`SQL` · `REST APIs` · `Python automation` · `Data analysis` · `AI-assisted engineering`
-
-</div>
-
-## Repository gallery
-
-A visual index of the six repositories featured in my public repository collection. Select a card to open its repository.
+Select a repository card to open its source.
 
 | [![Data Pulse](assets/pin-1.svg)](https://github.com/ShaheerKhanQureshi/Data-Pulse-master) | [![Twitter Sentiment](assets/pin-2.svg)](https://github.com/ShaheerKhanQureshi/Twitter-Sentiment-Analysis-master) |
 | :---: | :---: |
-
 | [![Health Risk Assessment](assets/pin-3.svg)](https://github.com/ShaheerKhanQureshi/Health_Risk_Assessment) | [![Ledger Vendor Management](assets/pin-4.svg)](https://github.com/ShaheerKhanQureshi/ledgervendormanagment) |
-| :---: | :---: |
-
 | [![Django Health Risk](assets/pin-5.svg)](https://github.com/ShaheerKhanQureshi/django-health_risk_assessment) | [![Insurance Calculator](assets/pin-6.svg)](https://github.com/ShaheerKhanQureshi/Insurance-Calculator) |
-| :---: | :---: |
 
-[Browse all public repositories →](https://github.com/ShaheerKhanQureshi?tab=repositories)
+[![All repositories](assets/btn-all.svg)](https://github.com/ShaheerKhanQureshi?tab=repositories)
 
-## Engineering activity
+## Activity
 
-![Code momentum](assets/activity.svg)
+![Engineering activity — daily refresh](assets/activity.svg)
 
-[![Contribution activity animation](assets/contributions.svg)](https://github.com/ShaheerKhanQureshi?tab=overview)
+[![Animated contribution history](assets/contributions.svg)](https://github.com/ShaheerKhanQureshi?tab=overview)
 
-<details>
-<summary><strong>Explore contribution history and repository activity</strong></summary>
+Contribution animation is generated from GitHub activity. The native contribution calendar remains the authoritative record.
 
-- [Native GitHub contribution calendar and activity](https://github.com/ShaheerKhanQureshi?tab=overview)
-- [Repository languages and code](https://github.com/ShaheerKhanQureshi?tab=repositories)
-
-The animated contribution grid refreshes through GitHub Actions. Native GitHub activity remains the authoritative record.
-
-</details>
-
-## Let's build something useful
-
-Based in Karachi, Pakistan. Interested in software engineering, backend architecture, practical automation and data-driven applications.
+## Connect
 
 <div align="center">
 
-[![Portfolio](assets/contact-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![LinkedIn](assets/contact-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Email](assets/contact-email.svg)](mailto:qshaheer.khan@gmail.com) [![GitHub](assets/contact-github.svg)](https://github.com/ShaheerKhanQureshi)
+[![Portfolio](assets/btn-portfolio.svg)](https://shaheerkhanqureshi.netlify.app) [![Linkedin](assets/btn-linkedin.svg)](https://www.linkedin.com/in/shaheerkhanqureshi/) [![Github](assets/btn-github.svg)](https://github.com/ShaheerKhanQureshi) [![Email](assets/btn-email.svg)](mailto:qshaheer.khan@gmail.com)
 
 **Ideas → Architecture → Working software**
 
